@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Refresh upstream source pins and components after reviewing 35 newly discovered plugins. Release 17 after source, settings and protocol compatibility review; keep 16 out for concrete client, authentication or workflow incompatibilities and two for tenant-specific callback confirmation. Expensify, Redo and SAP UX Fiori Tools are Desktop-only; CreateOS and FitMetrics use their shipped API-key settings. Hold the updated BigQuery remote MCP entry until Remy's Google OAuth provider is available. Keep PayPal's vendor-authored sandbox toolkit, preserve public Twilio documentation access, and correct the Wix credential-path false positive. The main feed contains 357 entries (125 re-pinned); four listings disappeared upstream. No private-account acceptance, catalog publication or production sync is claimed.
+
 - Let Atlassian run in Cloud: its entry is `surfaces: ["desktop", "cloud"]` with no `cloudUnsupported`, matching the reviewed verdict in remy's `scripts/catalog/catalog_cloud.json` (`cloud: true`: the Rovo MCP server accepts Remy's HTTPS callback once the customer's organization admin allows it; users still authorize their organization). Verified on dev 2026-11-17: a Slack Tag run read a remy-test Confluence page through the user's Atlassian connection signed in by address through remy-service.
 
 - Categorize five code/Git/PR plugins as Development, Carta Cap Table/Carta Investors/LinqAlpha as Finance, and Hunter/Wavus as Sales after checking pinned manifests, agents and skills. Reproject both complete pinned feeds without changing source pins, components, exclusions or entry counts; align the hand-maintained Wavus index and manifest.
