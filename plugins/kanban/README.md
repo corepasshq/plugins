@@ -1,10 +1,10 @@
-# Corepass Work
+# Corepass HQ
 
 The team board at [work.corepass.com](https://work.corepass.com), as tools an
 agent can call: the roster, the cards, the epics.
 
 One hosted MCP server, no local install. On first use the agent opens a browser
-to Corepass Work, you sign in with your ordinary board password and allow it, and
+to Corepass HQ, you sign in with your ordinary board password and allow it, and
 the token it gets back acts as **you** — cards it creates are authored by you and
 show your name in their history, not a bot's.
 
