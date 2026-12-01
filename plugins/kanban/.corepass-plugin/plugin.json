@@ -1,7 +1,7 @@
 {
   "name": "kanban",
-  "displayName": "Corepass Work",
-  "description": "The Corepass Work board — read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
+  "displayName": "Corepass HQ",
+  "description": "The Corepass HQ board — read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
   "version": "0.1.0",
   "author": {
     "name": "Corepass",
