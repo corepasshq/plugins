@@ -39435,14 +39435,14 @@
   },
   {
    "name": "kanban",
-   "displayName": "Corepass Work",
-   "description": "The Corepass Work board \u2014 read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
+   "displayName": "Corepass HQ",
+   "description": "The Corepass HQ board \u2014 read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
    "source": {
     "type": "git-subdir",
     "url": "https://github.com/corepasshq/plugins",
     "path": "plugins/kanban",
     "ref": null,
-    "sha": "4d1bf73a89c2c7a2cb5581872c8ce288187c7719"
+    "sha": "83e2811294680044da28cba76c2db1621af20092"
    },
    "license": "proprietary",
    "category": "productivity",
