@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "category": "productivity",
+      "displayLimit": 6,
+      "names": [
+        "notion",
+        "linear",
+        "atlassian",
+        "airtable",
+        "zapier",
+        "exa",
+        "intercom",
+        "dropbox",
+        "discord",
+        "desktop-commander",
+        "coda",
+        "todoist",
+        "calendly"
+      ]
+    },
+    {
+      "category": "development",
+      "displayLimit": 6,
+      "names": [
+        "github",
+        "context7",
+        "frontend-design",
+        "playwright",
+        "superpowers",
+        "coderabbit",
+        "postman",
+        "sanity",
+        "mapbox",
+        "mintlify",
+        "resend",
+        "mcp-server-dev",
+        "serena"
+      ]
+    },
+    {
+      "category": "database",
+      "displayLimit": 6,
+      "names": [
+        "supabase",
+        "neon",
+        "clickhouse",
+        "duckdb-skills",
+        "planetscale",
+        "redis-development",
+        "firebase",
+        "cockroachdb",
+        "aiven"
+      ]
+    },
+    {
+      "category": "data-analytics",
+      "displayLimit": 6,
+      "names": [
+        "posthog-mcp",
+        "atlan",
+        "brightdata-plugin",
+        "data-engineering",
+        "mixpanel",
+        "fiftyone",
+        "nimble",
+        "zyte-web-data"
+      ]
+    },
+    {
+      "category": "design",
+      "displayLimit": 6,
+      "names": [
+        "canva",
+        "miro",
+        "excalidraw",
+        "runway-api",
+        "superdesign",
+        "hyperframes",
+        "ui-theme-designer"
+      ]
+    },
+    {
+      "category": "agent-orchestration",
+      "displayLimit": 6,
+      "names": [
+        "tinyfish"
+      ]
+    },
+    {
+      "category": "deployment",
+      "displayLimit": 6,
+      "names": [
+        "vercel",
+        "cloudflare",
+        "azure",
+        "railway",
+        "hostinger",
+        "valtown",
+        "deploy-on-aws",
+        "google-cloud-storage"
+      ]
+    },
+    {
+      "category": "infrastructure",
+      "displayLimit": 6,
+      "names": [
+        "fastly-agent-toolkit"
+      ]
+    },
+    {
+      "category": "monitoring",
+      "displayLimit": 6,
+      "names": [
+        "sentry",
+        "grafana-cloud-mcp",
+        "honeycomb",
+        "incident-io",
+        "newrelic",
+        "dynatrace",
+        "pagerduty",
+        "posthog",
+        "amplitude",
+        "logfire"
+      ]
+    },
+    {
+      "category": "security",
+      "displayLimit": 6,
+      "names": [
+        "claude-security",
+        "auth0",
+        "42crunch-api-security-testing",
+        "vanta",
+        "ai-plugins",
+        "sonatype-guide",
+        "semgrep",
+        "sonarqube",
+        "aikido",
+        "workos",
+        "jfrog"
+      ]
+    },
+    {
+      "category": "sales",
+      "displayLimit": 6,
+      "names": [
+        "hubspot",
+        "salesforce",
+        "apollo",
+        "hunter",
+        "attio",
+        "wavus",
+        "clay",
+        "outreach",
+        "close",
+        "leadfeeder",
+        "lusha",
+        "monday-crm",
+        "carta-crm"
+      ]
+    },
+    {
+      "category": "marketing",
+      "displayLimit": 6,
+      "names": [
+        "activecampaign",
+        "klaviyo",
+        "ahrefs",
+        "customer-io",
+        "beehiiv",
+        "buffer",
+        "semrush",
+        "brevo",
+        "spotify-ads-api"
+      ]
+    },
+    {
+      "category": "finance",
+      "displayLimit": 6,
+      "names": [
+        "airwallex-agentos",
+        "brex",
+        "xero",
+        "carta-cap-table",
+        "carta-investors",
+        "linq-alpha",
+        "wingspan",
+        "netsuite-finance-analyst",
+        "gusto",
+        "coinbase"
+      ]
+    },
+    {
+      "category": "payments",
+      "displayLimit": 6,
+      "names": [
+        "stripe",
+        "paypal",
+        "square",
+        "circle-skills"
+      ]
+    }
+  ]
+}
