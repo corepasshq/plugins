@@ -8805,7 +8805,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -8903,7 +8903,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9206,7 +9206,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9260,7 +9260,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9461,7 +9461,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9560,7 +9560,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9613,7 +9613,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "data-analytics",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9663,7 +9663,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9810,7 +9810,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "security",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -9862,7 +9862,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10005,7 +10005,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10055,7 +10055,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10157,7 +10157,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10257,7 +10257,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "monitoring",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10411,7 +10411,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10514,7 +10514,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10565,7 +10565,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "database",
+   "category": "infrastructure",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10871,7 +10871,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -10922,7 +10922,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11076,7 +11076,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11178,7 +11178,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "deployment",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11281,7 +11281,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11382,7 +11382,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11484,7 +11484,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11638,7 +11638,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "monitoring",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11689,7 +11689,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11742,7 +11742,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "database",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11844,7 +11844,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11895,7 +11895,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -11945,7 +11945,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12053,7 +12053,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12105,7 +12105,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12156,7 +12156,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12360,7 +12360,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12413,7 +12413,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12466,7 +12466,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12565,7 +12565,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "design",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12617,7 +12617,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12772,7 +12772,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12824,7 +12824,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -12875,7 +12875,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13028,7 +13028,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13080,7 +13080,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13184,7 +13184,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13232,7 +13232,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13282,7 +13282,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13332,7 +13332,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13383,7 +13383,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13484,7 +13484,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "monitoring",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13585,7 +13585,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13636,7 +13636,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "development",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13686,7 +13686,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13787,7 +13787,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13837,7 +13837,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13938,7 +13938,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -13987,7 +13987,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14038,7 +14038,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14088,7 +14088,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "sales",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14189,7 +14189,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14240,7 +14240,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "agent-orchestration",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14384,7 +14384,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14586,7 +14586,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14633,7 +14633,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14682,7 +14682,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14730,7 +14730,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "security",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14778,7 +14778,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14826,7 +14826,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "monitoring",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14874,7 +14874,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14922,7 +14922,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -14971,7 +14971,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15067,7 +15067,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15115,7 +15115,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "monitoring",
+   "category": "data-analytics",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15163,7 +15163,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15212,7 +15212,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15259,7 +15259,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "payments",
+   "category": "finance",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15354,7 +15354,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15401,7 +15401,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15495,7 +15495,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15542,7 +15542,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15590,7 +15590,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "data-analytics",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15638,7 +15638,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15687,7 +15687,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "security",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15877,7 +15877,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "data-analytics",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15924,7 +15924,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -15972,7 +15972,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16020,7 +16020,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "data-analytics",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16068,7 +16068,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "data-analytics",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16116,7 +16116,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16209,7 +16209,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16307,7 +16307,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16354,7 +16354,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "agent-orchestration",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16400,7 +16400,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16448,7 +16448,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16589,7 +16589,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "marketing",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16636,7 +16636,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16731,7 +16731,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "security",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16872,7 +16872,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "development",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16919,7 +16919,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -16966,7 +16966,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "finance",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -17013,7 +17013,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "marketing",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -17201,7 +17201,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "deployment",
+   "category": "agent-orchestration",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
@@ -17248,7 +17248,7 @@
     "ref": "main",
     "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
    },
-   "category": "design",
+   "category": "productivity",
    "strict": null,
    "license": "MIT",
    "repository": "https://github.com/cursor/plugins",
