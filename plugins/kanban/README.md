@@ -1,14 +1,12 @@
 # Corepass HQ
 
-The team board at [work.corepass.com](https://work.corepass.com), as tools an
-agent can call: the roster, the cards, the epics.
+Connect an agent to [Corepass HQ](https://hq.corepass.com). Available tools
+depend on the permissions you grant for Board, Ideas, Docs and Whiteboards.
 
-One hosted MCP server, no local install. On first use the agent opens a browser
-to Corepass HQ, you sign in with your ordinary board password and allow it, and
-the token it gets back acts as **you** — cards it creates are authored by you and
-show your name in their history, not a bot's.
+On first use, sign in to Corepass HQ in your browser and review the requested
+permissions. With a personal connection, the agent acts as **you**.
 
-## Tools
+## Board tools
 
 | | |
 |---|---|
