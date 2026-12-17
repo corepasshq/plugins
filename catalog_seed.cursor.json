@@ -91,7 +91,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "teaching",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -130,7 +130,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "continual-learning",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -198,7 +198,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "cursor-team-kit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -346,7 +346,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "thermos",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -408,7 +408,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "create-plugin",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -463,7 +463,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "ralph-loop",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -557,7 +557,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "agent-compatibility",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -619,7 +619,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "cli-for-agent",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -659,7 +659,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "pr-review-canvas",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -697,7 +697,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "docs-canvas",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -735,7 +735,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "cursor-sdk",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -775,7 +775,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "origin-apps",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -813,7 +813,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "orchestrate",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -862,7 +862,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "pstack",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -1208,7 +1208,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "dyl-stack",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -1223,7 +1223,7 @@
     "code-review",
     "agent-style"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/dyl-stack/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/dyl-stack/assets/logo.png",
    "skills": [
     {
      "name": "build-figma",
@@ -1269,7 +1269,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "grok-voice",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -1323,7 +1323,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "advisor",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -1456,7 +1456,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gmail",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1502,7 +1502,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-drive",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1556,7 +1556,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-calendar",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1603,7 +1603,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-docs",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1656,7 +1656,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-sheets",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1709,7 +1709,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-slides",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -1762,7 +1762,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-ads",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -1797,7 +1797,7 @@
     "keywords",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/google-ads/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/google-ads/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -1809,7 +1809,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-analytics",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -1843,7 +1843,7 @@
     "reports",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/google-analytics/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/google-analytics/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -1855,7 +1855,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-search-console",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -1889,7 +1889,7 @@
     "sitemaps",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/google-search-console/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/google-search-console/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -1901,7 +1901,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gong",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -1966,7 +1966,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/salesforce",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -2029,7 +2029,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/playwright",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -2076,7 +2076,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/github",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -2137,7 +2137,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ashby",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2185,7 +2185,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/greenhouse",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2220,7 +2220,7 @@
     "interviews",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/greenhouse/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/greenhouse/assets/logo.png",
    "tagline": "Review candidates, jobs and scorecards",
    "marketplace": "cursor"
   },
@@ -2233,7 +2233,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/hubspot",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -2300,7 +2300,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/intercom",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2348,7 +2348,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zoom",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2414,7 +2414,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/x",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -2477,7 +2477,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/clay",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -2525,7 +2525,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/circleback",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2572,7 +2572,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/docusign",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2637,7 +2637,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/navan",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -2685,7 +2685,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/profound",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -2734,7 +2734,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/juicebox",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -2782,7 +2782,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/outreach",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -2830,7 +2830,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/amplemarket",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -2878,7 +2878,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/klaviyo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -2926,7 +2926,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/customer-io",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -2974,7 +2974,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/mailerlite",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -3022,7 +3022,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/brevo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -3083,7 +3083,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/typeform",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3130,7 +3130,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/jotform",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3176,7 +3176,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/semrush",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -3224,7 +3224,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ahrefs",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -3272,7 +3272,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/godaddy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3319,7 +3319,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/upwork",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3367,7 +3367,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/workable",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3415,7 +3415,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/brex",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -3463,7 +3463,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/todoist",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3510,7 +3510,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/calendly",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3557,7 +3557,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/smartsheet",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3617,7 +3617,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/wrike",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3677,7 +3677,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/coda",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3724,7 +3724,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/guru",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3771,7 +3771,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fireflies",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3818,7 +3818,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/otter",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3865,7 +3865,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fathom",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3912,7 +3912,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/craft",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -3959,7 +3959,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/mem",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4006,7 +4006,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/readwise",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4053,7 +4053,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/similarweb",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -4112,7 +4112,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/xero",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -4159,7 +4159,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/outlook",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4204,7 +4204,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/outlook-calendar",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4250,7 +4250,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/onedrive",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4295,7 +4295,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sharepoint",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4341,7 +4341,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/teams",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4386,7 +4386,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/power-bi",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -4421,7 +4421,7 @@
     "analytics",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/power-bi/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/power-bi/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -4433,7 +4433,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/finance",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -4481,7 +4481,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/x-ads",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -4529,7 +4529,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/meta-ads",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -4567,7 +4567,7 @@
     "insights",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/meta-ads/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/meta-ads/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -4579,7 +4579,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/attio",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -4628,7 +4628,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/hunter",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -4696,7 +4696,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/stable",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4744,7 +4744,7 @@
     "api",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/stable/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/stable/assets/logo.png",
    "tagline": "Find mail and read scanned documents",
    "marketplace": "cursor"
   },
@@ -4757,7 +4757,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gamma",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -4805,7 +4805,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/webull",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -4854,7 +4854,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sp-global",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -4903,7 +4903,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/interactive-brokers",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -4952,7 +4952,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/meltwater",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -5001,7 +5001,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/daloopa",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -5050,7 +5050,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/pitchbook",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -5086,7 +5086,7 @@
     "funds",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/pitchbook/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/pitchbook/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -5098,7 +5098,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/excalidraw",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -5149,7 +5149,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/google-cloud-bigquery",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "database",
    "strict": null,
@@ -5217,7 +5217,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/statsig",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -5266,7 +5266,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/robinhood",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -5317,7 +5317,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/coinbase",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -5366,7 +5366,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/etoro-trading",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -5416,7 +5416,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/x-money",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -5476,7 +5476,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/shopify-store",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -5513,7 +5513,7 @@
     "grok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/shopify-store/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/shopify-store/assets/logo.png",
    "rules": [
     {
      "name": "shopify",
@@ -5533,7 +5533,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tinyfish",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "agent-orchestration",
    "strict": null,
@@ -5570,7 +5570,7 @@
     "playwright",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/tinyfish/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/tinyfish/assets/logo.png",
    "tagline": "Automate multi-step web tasks",
    "marketplace": "cursor"
   },
@@ -5583,7 +5583,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/beehiiv",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -5620,7 +5620,7 @@
     "creator",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/beehiiv/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/beehiiv/assets/logo.png",
    "tagline": "Draft posts and manage subscribers",
    "marketplace": "cursor"
   },
@@ -5633,7 +5633,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/trello",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -5671,7 +5671,7 @@
     "planner",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/trello/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/trello/assets/logo.png",
    "tagline": "Organize boards, lists and cards",
    "marketplace": "cursor"
   },
@@ -5684,7 +5684,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/buffer",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -5721,7 +5721,7 @@
     "ideas",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/buffer/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/buffer/assets/logo.png",
    "tagline": "Schedule and publish social posts",
    "marketplace": "cursor"
   },
@@ -5734,7 +5734,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/plaud",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -5771,7 +5771,7 @@
     "action items",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/plaud/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/plaud/assets/logo.png",
    "tagline": "Search recordings and voice notes",
    "marketplace": "cursor"
   },
@@ -5784,7 +5784,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/posthog-mcp",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -5821,7 +5821,7 @@
     "sql",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/posthog-mcp/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/posthog-mcp/assets/logo.png",
    "tagline": "Query analytics and review replays",
    "marketplace": "cursor"
   },
@@ -5834,7 +5834,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/quickbooks-online",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -5872,7 +5872,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/quickbooks-online/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/quickbooks-online/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -5884,7 +5884,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/workday",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -5903,7 +5903,7 @@
     "recruiting",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/workday/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/workday/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -5915,7 +5915,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/whatsapp-business",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -5952,7 +5952,7 @@
     "messaging",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/whatsapp-business/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/whatsapp-business/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -5964,7 +5964,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zoho-crm",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -5981,7 +5981,7 @@
     "deals",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/zoho-crm/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/zoho-crm/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -5993,7 +5993,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zoho-desk",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6009,7 +6009,7 @@
     "knowledge base",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/zoho-desk/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/zoho-desk/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6021,7 +6021,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zoho-books",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6038,7 +6038,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/zoho-books/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/zoho-books/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6050,7 +6050,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/business-central",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6066,7 +6066,7 @@
     "invoices",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/business-central/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/business-central/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6078,7 +6078,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sap-s4hana-cloud",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6115,7 +6115,7 @@
     "erp",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/sap-s4hana-cloud/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/sap-s4hana-cloud/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6127,7 +6127,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/dynamics-365-sales",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6145,7 +6145,7 @@
     "opportunities",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/dynamics-365-sales/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/dynamics-365-sales/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6157,7 +6157,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/oracle-fusion-cloud-erp",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6194,7 +6194,7 @@
     "financials",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/oracle-fusion-cloud-erp/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/oracle-fusion-cloud-erp/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6206,7 +6206,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/square",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -6245,7 +6245,7 @@
     "commerce",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/square/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/square/assets/logo.png",
    "tagline": "Manage payments, orders and invoices",
    "marketplace": "cursor"
   },
@@ -6258,7 +6258,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tailscale",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6276,7 +6276,7 @@
     "grok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/tailscale/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/tailscale/assets/logo.svg",
    "skills": [
     {
      "name": "tailscale-setup",
@@ -6295,7 +6295,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/highlevel",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6335,7 +6335,7 @@
     "marketing",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/highlevel/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/highlevel/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6347,7 +6347,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/finary",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -6385,7 +6385,7 @@
     "personal finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/finary/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/finary/assets/logo.png",
    "tagline": "Read your net worth, holdings and spending",
    "marketplace": "cursor"
   },
@@ -6398,7 +6398,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tiktok-for-business",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -6436,7 +6436,7 @@
     "audiences",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/tiktok-for-business/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/tiktok-for-business/assets/logo.png",
    "tagline": "Run and report on TikTok ad campaigns",
    "marketplace": "cursor"
   },
@@ -6449,7 +6449,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gusto",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -6486,7 +6486,7 @@
     "timesheets",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/gusto/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/gusto/assets/logo.png",
    "tagline": "Work with payroll, people and time off",
    "marketplace": "cursor"
   },
@@ -6499,7 +6499,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gopuff",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6545,7 +6545,7 @@
     "grok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/gopuff/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/gopuff/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6557,7 +6557,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/databricks-genie",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6619,7 +6619,7 @@
     "lakehouse",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/databricks-genie/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/databricks-genie/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6631,7 +6631,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/lark",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6665,7 +6665,7 @@
     "messages",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/lark/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/lark/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6677,7 +6677,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/lark-base",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -6732,7 +6732,7 @@
     "records",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/lark-base/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/lark-base/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -6744,7 +6744,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/feishu",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -6777,7 +6777,7 @@
     "messages",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/feishu/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/feishu/assets/logo.png",
    "tagline": "Search and edit Feishu docs and chats",
    "marketplace": "cursor"
   },
@@ -6790,7 +6790,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/vanta",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "security",
    "strict": null,
@@ -6853,7 +6853,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ringcentral-phone",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -6887,7 +6887,7 @@
     "sms",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/ringcentral-phone/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/ringcentral-phone/assets/logo.png",
    "tagline": "Review calls, voicemail and texts, and send SMS",
    "marketplace": "cursor"
   },
@@ -6900,7 +6900,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ringcentral-chat",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -6933,7 +6933,7 @@
     "team messaging",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/ringcentral-chat/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/ringcentral-chat/assets/logo.png",
    "tagline": "Read and post in RingCentral team chats",
    "marketplace": "cursor"
   },
@@ -6946,7 +6946,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/servicenow",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -7016,7 +7016,7 @@
     "mcp server console",
     "now assist"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/servicenow/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/servicenow/assets/logo.svg",
    "tagline": "Use the tools your ServiceNow instance publishes",
    "marketplace": "cursor"
   },
@@ -7029,7 +7029,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/rippling",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -7074,7 +7074,7 @@
     "policy",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/rippling/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/rippling/assets/logo.png",
    "tagline": "Look up people and time off, and request leave",
    "marketplace": "cursor"
   },
@@ -7087,7 +7087,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/onepay",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -7128,7 +7128,7 @@
     "grok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/onepay/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/onepay/assets/logo.svg",
    "rules": [
     {
      "name": "onepay",
@@ -7148,7 +7148,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/questrade",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -7186,7 +7186,7 @@
     "canada",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/questrade/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/questrade/assets/logo.png",
    "tagline": "Track your portfolio and market data",
    "marketplace": "cursor"
   },
@@ -7199,7 +7199,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tesla",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7233,7 +7233,7 @@
     "powerwall",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/tesla/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/tesla/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -7245,7 +7245,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/uber-courier",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7278,7 +7278,7 @@
     "delivery",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/uber-courier/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/uber-courier/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -7290,7 +7290,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fitmetrics",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -7357,7 +7357,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/mixpanel",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -7411,7 +7411,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/metricool",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7448,7 +7448,7 @@
     "ads",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/metricool/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/metricool/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7460,7 +7460,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/eight-sleep",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7497,7 +7497,7 @@
     "alarms",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/eight-sleep/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/eight-sleep/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7509,7 +7509,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/netsuite",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7553,7 +7553,7 @@
     "ai connector service",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/netsuite/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/netsuite/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7565,7 +7565,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/front",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7600,7 +7600,7 @@
     "email",
     "conversations"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/front/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/front/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7612,7 +7612,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/paypal",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -7663,7 +7663,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/engine",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7701,7 +7701,7 @@
     "support",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/engine/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/engine/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7713,7 +7713,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/squarespace",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7749,7 +7749,7 @@
     "commerce",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/squarespace/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/squarespace/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -7761,7 +7761,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/runta",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -7799,7 +7799,7 @@
     "vnc",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/runta/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/runta/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -7811,7 +7811,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/hospitable",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -7868,7 +7868,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/close",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -7923,7 +7923,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/factset",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -7976,7 +7976,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/redo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -8035,7 +8035,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/strava",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8071,7 +8071,7 @@
     "workouts",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/strava/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/strava/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -8083,7 +8083,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/expensify",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -8136,7 +8136,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/rillet",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -8191,7 +8191,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/item",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -8247,7 +8247,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/hq",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -8304,7 +8304,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/createos",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "deployment",
    "strict": null,
@@ -8366,7 +8366,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fiscal-ai",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -8426,7 +8426,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/lmty",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -8485,7 +8485,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sabre-developer-hub",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -8544,7 +8544,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/freshbooks",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8580,7 +8580,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/freshbooks/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/freshbooks/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -8592,7 +8592,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/campfire",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -8646,7 +8646,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/easyship",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8684,7 +8684,7 @@
     "ecommerce",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/easyship/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/easyship/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -8696,7 +8696,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/folk",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -8752,7 +8752,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/shopback",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8791,7 +8791,7 @@
     "travel",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/shopback/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/shopback/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -8803,7 +8803,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ploid",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -8854,7 +8854,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/reddit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8889,7 +8889,7 @@
     "social",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/reddit/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/reddit/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -8901,7 +8901,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/lemlist",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -8954,7 +8954,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/apero",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -8992,7 +8992,7 @@
     "quebec",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/apero/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/apero/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9004,7 +9004,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/bill",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9040,7 +9040,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/bill/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/bill/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9052,7 +9052,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/publer",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9093,7 +9093,7 @@
     "tiktok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/publer/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/publer/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9105,7 +9105,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/artlist",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9140,7 +9140,7 @@
     "voice-over",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/artlist/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/artlist/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9152,7 +9152,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/capital-one-shopping",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9192,19 +9192,19 @@
     "retailers",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/capital-one-shopping/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/capital-one-shopping/assets/logo.png",
    "marketplace": "cursor"
   },
   {
    "name": "scalable-capital",
    "displayName": "Scalable Capital",
-   "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans.",
+   "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok\u2019s and Grok Bot\u2019s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing.",
    "source": {
     "type": "git-subdir",
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/scalable-capital",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -9233,6 +9233,7 @@
    "keywords": [
     "scalable capital",
     "scalable",
+    "finance",
     "brokerage",
     "investing",
     "trading",
@@ -9258,7 +9259,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/orion-sleep",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -9309,7 +9310,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/webex",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9348,7 +9349,7 @@
     "collaboration",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/webex/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/webex/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9360,7 +9361,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/esky",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9397,7 +9398,7 @@
     "trip planning",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/esky/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/esky/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9409,7 +9410,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/newegg",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -9459,7 +9460,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/vonage",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -9510,7 +9511,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/wego",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9546,7 +9547,7 @@
     "trip planning",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/wego/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/wego/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9558,7 +9559,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/binance",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -9611,7 +9612,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/glassnode",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -9661,7 +9662,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/seatgeek",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -9711,7 +9712,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/luxury-escapes",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -9747,7 +9748,7 @@
     "trip planning",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/luxury-escapes/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/luxury-escapes/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -9759,7 +9760,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/wolfram",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -9808,7 +9809,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/dewa",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -9860,7 +9861,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/morpho",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -9916,7 +9917,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/redocly",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -10003,7 +10004,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/airtasker",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10053,7 +10054,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tactiq",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10104,7 +10105,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/phrase",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -10143,7 +10144,7 @@
     "style guides",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/phrase/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/phrase/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -10155,7 +10156,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/stack-overflow",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -10204,7 +10205,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/alchemy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -10243,7 +10244,7 @@
     "crypto",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/alchemy/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/alchemy/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -10255,7 +10256,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/canny",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10307,7 +10308,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/assemblyai",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -10359,7 +10360,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/quantum-metric",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -10409,7 +10410,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/taskade",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10460,7 +10461,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/axiom",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "monitoring",
    "strict": null,
@@ -10512,7 +10513,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/plivo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -10563,7 +10564,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/pinata",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "infrastructure",
    "strict": null,
@@ -10614,7 +10615,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/artificial-analysis",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -10665,7 +10666,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/magic-hour",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -10717,7 +10718,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/pixverse",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -10767,7 +10768,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ipinfo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "security",
    "strict": null,
@@ -10818,7 +10819,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/deliverect",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -10857,7 +10858,7 @@
     "read-only",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/deliverect/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/deliverect/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -10869,7 +10870,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/paperform",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10920,7 +10921,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/raindrop",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -10970,7 +10971,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/rocketreach",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -11022,7 +11023,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/pollo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -11068,13 +11069,13 @@
   {
    "name": "tolstoy",
    "displayName": "Tolstoy",
-   "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
+   "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder.",
    "source": {
     "type": "git-subdir",
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tolstoy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -11124,7 +11125,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fish-audio",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -11176,7 +11177,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gleap",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -11228,7 +11229,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/shipbook",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "monitoring",
    "strict": null,
@@ -11279,7 +11280,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/process-street",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -11331,7 +11332,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/oobit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -11380,7 +11381,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tomba",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -11431,7 +11432,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fair-value-calculator",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -11482,7 +11483,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/emailit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -11535,7 +11536,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/formaloo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -11573,7 +11574,7 @@
     "webhooks",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/formaloo/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/formaloo/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -11585,7 +11586,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/templated",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -11636,7 +11637,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/redirhub",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -11687,7 +11688,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/convirza",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -11740,7 +11741,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/leadspicker",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -11791,7 +11792,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/jepto",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -11830,7 +11831,7 @@
     "agencies",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/jepto/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/jepto/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -11842,7 +11843,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/shortsintel",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -11893,7 +11894,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/italic",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -11943,7 +11944,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/evaboot",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -11995,7 +11996,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/windsor-ai",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -12051,7 +12052,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/adplug",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -12103,7 +12104,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/the-drive-ai",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -12154,7 +12155,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/easypdf",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -12206,7 +12207,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/keboola",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -12257,7 +12258,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/phare",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "monitoring",
    "strict": null,
@@ -12307,7 +12308,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/grain",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -12358,7 +12359,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/facturadirecta",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -12411,7 +12412,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ambrook",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -12464,7 +12465,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/insertchat",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -12514,7 +12515,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zarla",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -12551,7 +12552,7 @@
     "small business",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/zarla/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/zarla/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -12563,7 +12564,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/dadan",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -12615,7 +12616,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/contextqa",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -12666,7 +12667,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/subbly",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -12719,7 +12720,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/mailslurp",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -12770,7 +12771,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/buzzfy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -12822,7 +12823,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/signal-house",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -12873,7 +12874,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/linqsender",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -12923,7 +12924,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/submagic",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -12974,7 +12975,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/creative-claw",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -13020,13 +13021,13 @@
   {
    "name": "paidsync",
    "displayName": "Paidsync",
-   "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
+   "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor.",
    "source": {
     "type": "git-subdir",
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/paidsync",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -13078,7 +13079,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/dealmachine",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -13130,7 +13131,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/relay",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -13170,7 +13171,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/relay/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/relay/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -13182,7 +13183,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/pylon",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -13230,7 +13231,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/beacons",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -13280,7 +13281,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/parcellab",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -13330,7 +13331,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/anydo",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -13381,7 +13382,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/leadpages",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -13431,7 +13432,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/reap",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -13482,7 +13483,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/raygun",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "monitoring",
    "strict": null,
@@ -13532,7 +13533,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/takeprofit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -13583,7 +13584,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/officina",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -13634,7 +13635,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/buildy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -13684,7 +13685,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/reachkit",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -13734,7 +13735,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/getimg",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -13785,7 +13786,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/bilance",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -13835,7 +13836,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/apogee",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -13886,7 +13887,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/cobl",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -13924,7 +13925,7 @@
     "sales",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/cobl/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/cobl/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -13936,7 +13937,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/loot",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -13985,7 +13986,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/smartlead",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -14036,7 +14037,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/whatsable",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -14086,7 +14087,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/acquisity",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -14137,7 +14138,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/premierecopilot",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -14187,7 +14188,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/planoly",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -14238,7 +14239,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/parloa",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "agent-orchestration",
    "strict": null,
@@ -14280,13 +14281,13 @@
   {
    "name": "zendesk",
    "displayName": "Zendesk",
-   "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions.",
+   "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center > AI > External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650.",
    "source": {
     "type": "git-subdir",
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/zendesk",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -14321,7 +14322,7 @@
     "customer service",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/zendesk/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/zendesk/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -14333,7 +14334,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/crimson-health",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -14370,7 +14371,7 @@
     "grok",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/crimson-health/assets/logo.svg",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/crimson-health/assets/logo.svg",
    "marketplace": "cursor"
   },
   {
@@ -14382,7 +14383,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/prosocial",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14439,7 +14440,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/usercall",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -14486,7 +14487,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/twelfth",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -14535,7 +14536,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fyn",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -14584,7 +14585,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sitewarming",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -14631,7 +14632,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/veriacta",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14680,7 +14681,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/spiderlook",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -14728,7 +14729,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/lufthaven",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14776,7 +14777,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/planewx",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14824,7 +14825,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/repslog",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14872,7 +14873,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/publora",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -14920,7 +14921,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/fitnito",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -14969,7 +14970,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/juicer",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -15017,7 +15018,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/masonry",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -15065,7 +15066,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/instafill",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15113,7 +15114,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/perigon",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -15161,7 +15162,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/leanscaper",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15210,7 +15211,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/17track",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15257,7 +15258,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/receiptor-ai",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -15304,7 +15305,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ppc-io",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -15352,7 +15353,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/tripsy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15399,7 +15400,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/proofsource",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -15446,7 +15447,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sleek",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -15493,7 +15494,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/gloriads",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -15540,7 +15541,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/jet",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15588,7 +15589,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/trendwidget",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -15636,7 +15637,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/connecteam",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15685,7 +15686,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/ordalie",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "security",
    "strict": null,
@@ -15734,7 +15735,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/checkmyads",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -15781,7 +15782,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/hexby",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -15828,7 +15829,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/dotsy",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -15875,7 +15876,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/leapio",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -15922,7 +15923,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/humetric",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -15970,7 +15971,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/simpledock",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16018,7 +16019,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/eclincher",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -16066,7 +16067,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/minds",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -16114,7 +16115,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/aiapply",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16161,7 +16162,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/snippet",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -16207,7 +16208,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/oneup",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -16253,7 +16254,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/rho",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -16293,7 +16294,7 @@
     "finance",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/rho/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/rho/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -16305,7 +16306,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/helpdesky",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16352,7 +16353,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/revensi",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "agent-orchestration",
    "strict": null,
@@ -16398,7 +16399,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/agentmash",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16446,7 +16447,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/memoket",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16493,7 +16494,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/daydream",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "design",
    "strict": null,
@@ -16540,7 +16541,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/section-store",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "development",
    "strict": null,
@@ -16587,7 +16588,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/morel",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16634,7 +16635,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/nonito",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -16682,7 +16683,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/noticed",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "sales",
    "strict": null,
@@ -16729,7 +16730,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/versatly",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16776,7 +16777,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/sota2",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -16823,7 +16824,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/asinrating",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "data-analytics",
    "strict": null,
@@ -16870,7 +16871,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/grocerypulse",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16917,7 +16918,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/salsmart",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -16964,7 +16965,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/podtyper",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -17011,7 +17012,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/runneth",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "marketing",
    "strict": null,
@@ -17059,7 +17060,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/polymarket",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "finance",
    "strict": null,
@@ -17105,7 +17106,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/nansen",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": null,
    "strict": null,
@@ -17140,7 +17141,7 @@
     "blockchain",
     "mcp"
    ],
-   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/nansen/assets/logo.png",
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/nansen/assets/logo.png",
    "marketplace": "cursor"
   },
   {
@@ -17152,7 +17153,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/snaplii",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "payments",
    "strict": null,
@@ -17199,7 +17200,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/agentline",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "agent-orchestration",
    "strict": null,
@@ -17246,7 +17247,7 @@
     "url": "https://github.com/cursor/plugins",
     "path": "third_party/askedith",
     "ref": "main",
-    "sha": "0a7e681e52d45436846fd182ca728e7d5b5f7435"
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
    },
    "category": "productivity",
    "strict": null,
@@ -17281,6 +17282,1547 @@
    ],
    "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/0a7e681e52d45436846fd182ca728e7d5b5f7435/third_party/askedith/assets/logo.png",
    "tagline": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby...",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "nubank",
+   "displayName": "Nubank",
+   "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/nubank",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "finance",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "nubank",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.nubank.com.br",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.nubank.com.br/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://nubank.com.br/",
+   "keywords": [
+    "nubank",
+    "pix",
+    "payments",
+    "banking",
+    "credit-card",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/nubank/assets/logo.png",
+   "tagline": "Check Nubank account and credit card activity and request supervised Pix payments.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "mailchimp",
+   "displayName": "Mailchimp",
+   "description": "Manage audiences, segments, campaigns, and reports.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/mailchimp",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "marketing",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "mailchimp",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.mailchimp.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.mailchimp.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://mailchimp.com/developer/mcp/guides/getting-started",
+   "keywords": [
+    "mailchimp",
+    "email",
+    "marketing",
+    "campaigns",
+    "audiences",
+    "segments",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/mailchimp/assets/logo.png",
+   "tagline": "Manage Mailchimp audiences, segments, email campaigns and reports.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "onenote",
+   "displayName": "Onenote",
+   "description": "Browse, read, create, and update Microsoft OneNote notebooks, sections, and pages.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/onenote",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "onenote",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "api.cursor.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://api.cursor.com/rest-mcp/onenote/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://github.com/cursor/plugins/tree/main/third_party/onenote",
+   "keywords": [
+    "onenote",
+    "notes",
+    "notebooks",
+    "microsoft",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/onenote/assets/logo.svg",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "ajel",
+   "displayName": "Ajel",
+   "description": "Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/ajel",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "ajel",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.ajel.sa",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.ajel.sa/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://ajel.sa",
+   "keywords": [
+    "ajel",
+    "news",
+    "saudi-arabia",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/ajel/assets/logo.png",
+   "tagline": "Search breaking Saudi, regional, and global news from Ajel in 10 languages.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "find-your-great",
+   "displayName": "Find Your Great",
+   "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/find-your-great",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "find-your-great",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "findyourgreat.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://findyourgreat.com/mcp/v1"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://findyourgreat.com",
+   "keywords": [
+    "find-your-great",
+    "feedback",
+    "coaching",
+    "meetings",
+    "career",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/find-your-great/assets/logo.png",
+   "tagline": "Private work feedback, coaching, meeting notes and activity history from Find Your Great.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "productboard",
+   "displayName": "Productboard",
+   "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/productboard",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "productboard",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.productboard.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.productboard.com"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.productboard.com",
+   "keywords": [
+    "productboard",
+    "product management",
+    "roadmap",
+    "features",
+    "customer feedback",
+    "specs",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/productboard/assets/logo.svg",
+   "tagline": "Search and update Productboard features, roadmaps, specs and customer feedback.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "spiking",
+   "displayName": "Spiking",
+   "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/spiking",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "finance",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "spiking",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.spiking.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.spiking.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://spiking.com",
+   "keywords": [
+    "spiking",
+    "stocks",
+    "sec-filings",
+    "13f",
+    "insider-trading",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/spiking/assets/logo.png",
+   "tagline": "Read-only US stock SEC 13F institutional filings and Form 4 insider trades.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "leadconnector",
+   "displayName": "Leadconnector",
+   "description": "Run your CRM, marketing, and payments from GrokBot",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/leadconnector",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": null,
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "leadconnector",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "services.leadconnectorhq.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://services.leadconnectorhq.com/mcp/cursor/v2"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.leadconnectorhq.com/",
+   "keywords": [
+    "leadconnector",
+    "crm",
+    "contacts",
+    "conversations",
+    "opportunities",
+    "pipelines",
+    "calendars",
+    "appointments",
+    "payments",
+    "marketing",
+    "workflows",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/leadconnector/assets/logo.png",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "3gpp-scout",
+   "displayName": "3Gpp Scout",
+   "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/3gpp-scout",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "development",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "3gpp-scout",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "api.3gppscout.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://api.3gppscout.com/mcp/"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://3gppscout.com/mcp/?src=cursor-marketplace",
+   "keywords": [
+    "3gpp",
+    "5g",
+    "nr",
+    "lte",
+    "telecom",
+    "specifications",
+    "tdocs",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/3gpp-scout/assets/logo.png",
+   "tagline": "Search 3GPP specifications, TDocs and meeting decisions with clause-level excerpts.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "shiftbrook",
+   "displayName": "Shiftbrook",
+   "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/shiftbrook",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "shiftbrook",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "shiftbrook.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://shiftbrook.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://shiftbrook.com",
+   "keywords": [
+    "shiftbrook",
+    "rota",
+    "staff-scheduling",
+    "shifts",
+    "leave",
+    "timesheets",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/shiftbrook/assets/logo.png",
+   "tagline": "Manage staff rotas, leave requests, shift swaps and timesheets in Shiftbrook.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "moneycoach",
+   "displayName": "Moneycoach",
+   "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/moneycoach",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "finance",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "moneycoach",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.moneycoach.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.moneycoach.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://moneycoach.ai",
+   "keywords": [
+    "moneycoach",
+    "spending",
+    "bills",
+    "budgets",
+    "savings-goals",
+    "net-worth",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/moneycoach/assets/logo.png",
+   "tagline": "Read-only access to your EU and US bank accounts, budgets, bills and net worth.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "memoring",
+   "displayName": "Memoring",
+   "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/memoring",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "memoring",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.memoring.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.memoring.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.memoring.ai",
+   "keywords": [
+    "memoring",
+    "recordings",
+    "meetings",
+    "transcripts",
+    "voice-memos",
+    "memory",
+    "notes",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/memoring/assets/logo.png",
+   "tagline": "Search meetings, conversations and voice memos recorded on your MemoRing smart ring.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "everyn",
+   "displayName": "Everyn",
+   "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/everyn",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "data-analytics",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "everyn",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.everyn.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.everyn.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.everyn.ai/",
+   "keywords": [
+    "everyn",
+    "datasets",
+    "agents",
+    "csv",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/everyn/assets/logo.png",
+   "tagline": "Run AI workflows across CSV datasets to enrich, classify, research and export rows.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "blotato",
+   "displayName": "Blotato",
+   "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/blotato",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "marketing",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "blotato",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.blotato.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.blotato.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.blotato.com",
+   "keywords": [
+    "blotato",
+    "social-media",
+    "scheduling",
+    "publishing",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/blotato/assets/logo.png",
+   "tagline": "Schedule and coordinate social media posts across connected accounts.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "wander",
+   "displayName": "Wander",
+   "description": "Search vacation homes on Wander, check availability, and estimate the price of a stay. Booking and payment happen on wander.com.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/wander",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "wander",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.wander.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.wander.com/mcp/grok"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.wander.com",
+   "keywords": [
+    "wander",
+    "vacation-rentals",
+    "travel",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/wander/assets/logo.png",
+   "tagline": "Search Wander luxury vacation homes, check availability and estimate stay prices.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "molecular-pour",
+   "displayName": "Molecular Pour",
+   "description": "Molecular Pour is a drink library built on flavor chemistry: each ingredient is mapped to its aroma compounds, and drinks bring together ingredients that share or complement them.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/molecular-pour",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "molecular-pour",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "molecularpour.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://molecularpour.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://molecularpour.com",
+   "keywords": [
+    "molecular-pour",
+    "cocktails",
+    "recipes",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/molecular-pour/assets/logo.png",
+   "tagline": "Explore a drink library built on flavor chemistry and aroma compound pairings.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "releve-de-compte",
+   "displayName": "Releve De Compte",
+   "description": "Compare les produits bancaires propos\u00e9s en France avec des chiffres \u00e0 jour, en euros pour votre cas : livrets d'\u00e9pargne, cr\u00e9dits immobiliers et \u00e0 la consommation, assurance de pr\u00eat, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des \u00e9tablissements sont relues en continu ; chaque offre porte la date de son relev\u00e9 et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donn\u00e9e personnelle demand\u00e9e. Indique aussi l'offre en t\u00eate d'un comparatif et le lien pour \u00eatre pr\u00e9venu gratuitement quand elle change.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/releve-de-compte",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "finance",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "releve-de-compte",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "relevedecompte.fr",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://relevedecompte.fr/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://relevedecompte.fr/",
+   "keywords": [
+    "releve-de-compte",
+    "banking",
+    "finance",
+    "france",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/releve-de-compte/assets/logo.png",
+   "tagline": "Compare French banking products including savings, mortgages, insurance and cards.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "guruwalk",
+   "displayName": "Guruwalk",
+   "description": "Find and book free walking tours (pay-what-you-want, led by local guides) and paid activities, tickets and day trips in 1,000+ cities. Search a city, check live availability for a date, time and group size, read itinerary, languages, meeting point and verified reviews, and get a booking link to guruwalk.com. Read-only, no sign-in needed.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/guruwalk",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "guruwalk",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "back.guruwalk.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://back.guruwalk.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://guruwalk.com",
+   "keywords": [
+    "guruwalk",
+    "tours",
+    "travel",
+    "activities",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/guruwalk/assets/logo.png",
+   "tagline": "Search free walking tours and travel activities in 1,000+ cities on GuruWalk.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "howbridge",
+   "displayName": "Howbridge",
+   "description": "HowBridge (\u597d\u904b\u5668, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/howbridge",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": null,
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "howbridge",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "0523.tw",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://0523.tw/mcp/public"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://0523.tw/developers",
+   "keywords": [
+    "howbridge",
+    "shipping",
+    "customs",
+    "taiwan",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/howbridge/assets/logo.png",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "ditty-cards",
+   "displayName": "Ditty Cards",
+   "description": "Find the right animated e-card from Ditty (ditty.studio), and the right words to go with it. Say who it's for and the occasion, and it shows matching cards as previews: a 3D character dancing to a song, some singing along. Pick one, get help writing a short message, and get a private link with the card, names and message already filled in. Free to use, no account needed, and nothing is bought or sent from the chat.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/ditty-cards",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "ditty-cards",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "ditty.studio",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://ditty.studio/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://ditty.studio",
+   "keywords": [
+    "ditty-cards",
+    "e-cards",
+    "greeting-cards",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/ditty-cards/assets/logo.png",
+   "tagline": "Find animated 3D e-cards on Ditty and draft custom occasion messages.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "growpulse",
+   "displayName": "Growpulse",
+   "description": "GrowPulse turns greenhouse climate into agronomic decisions. Connect your GrowPulse account to ask about climate, VPD, irrigation, harvest vs. projections, packing, crop health, phenology and labor, and get answers from your own greenhouse data. Read-only access (OAuth 2.0 with PKCE); each account only sees the greenhouses and modules it can access in GrowPulse.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/growpulse",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "data-analytics",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "growpulse",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "api.growpulse.mx",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://api.growpulse.mx/grok_mcp.php"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://growpulse.mx",
+   "keywords": [
+    "growpulse",
+    "greenhouse",
+    "agriculture",
+    "climate",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/growpulse/assets/logo.png",
+   "tagline": "Query greenhouse climate, VPD, irrigation, harvest and crop health analytics.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "suncani-hvar",
+   "displayName": "Suncani Hvar",
+   "description": "Search Sun\u010dani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/suncani-hvar",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "suncani-hvar",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.suncanihvar.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.suncanihvar.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.suncanihvar.com/ai",
+   "keywords": [
+    "suncani-hvar",
+    "hotels",
+    "hvar",
+    "croatia",
+    "travel",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/suncani-hvar/assets/logo.png",
+   "tagline": "Search Sun\u010dani Hvar hotels on Hvar island with live availability and price quotes.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "desert-luxury-estates",
+   "displayName": "Desert Luxury Estates",
+   "description": "Find live availability and all-inclusive prices for luxury vacation homes with private pools in Palm Springs, Palm Desert, Rancho Mirage, Indian Wells and La Quinta, direct from Desert Luxury Estates. Search homes by dates, guests, city, bedrooms or pets, see home details, amenities and photos, and get an itemized quote for one home and dates with a link to book direct. Read-only, no sign-in.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/desert-luxury-estates",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "desert-luxury-estates",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "api.desertluxuryestates.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://api.desertluxuryestates.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.desertluxuryestates.com",
+   "keywords": [
+    "desert-luxury-estates",
+    "palm-springs",
+    "vacation-rentals",
+    "travel",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/desert-luxury-estates/assets/logo.png",
+   "tagline": "Search luxury vacation homes with private pools in the Palm Springs area.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "expandeo",
+   "displayName": "Expandeo",
+   "description": "Expandeo.com is a price comparison service for e-shops in 22 countries in Europe and in the United States. Connect it to your AI assistant and ask: search products by name, model, brand or barcode (EAN), filter by price, e-shop, brand, size or color, see offers sorted from the cheapest (incl. price per kg, liter or piece), compare products, find cheaper alternatives and check the price history to see if the current price is a good deal. Prices come from e-shop feeds, usually updated daily; links lead to the e-shop. Sorted by price, never by payment from e-shops. Free, read-only, no account.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/expandeo",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": null,
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "expandeo",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.expandeo.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.expandeo.com"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.expandeo.com/agentic-shopping",
+   "keywords": [
+    "expandeo",
+    "price-comparison",
+    "shopping",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/expandeo/assets/logo.png",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "fastexpert",
+   "displayName": "Fastexpert",
+   "description": "FastExpert helps home buyers and sellers find the right real estate agent and explore homes across the United States.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/fastexpert",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "fastexpert",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "feai-services-api.fastexpert.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://feai-services-api.fastexpert.com/mcp/user"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.fastexpert.com",
+   "keywords": [
+    "fastexpert",
+    "real-estate",
+    "agents",
+    "homes",
+    "housing-market",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/fastexpert/assets/logo.png",
+   "tagline": "Find top US real estate agents and explore homes on FastExpert.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "brain-memory",
+   "displayName": "Brain Memory",
+   "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/brain-memory",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "agent-orchestration",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "brain-memory",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.brainmemory.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.brainmemory.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://brainmemory.ai",
+   "keywords": [
+    "brain-memory",
+    "memory",
+    "long-term-memory",
+    "preferences",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/brain-memory/assets/logo.png",
+   "tagline": "Long-term memory shared across your AI tools with consent-based recall.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "secondinbox",
+   "displayName": "Secondinbox",
+   "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/secondinbox",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "secondinbox",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "secondinbox.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://secondinbox.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://secondinbox.com",
+   "keywords": [
+    "secondinbox",
+    "temp-mail",
+    "temporary-email",
+    "disposable-email",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/secondinbox/assets/logo.svg",
+   "tagline": "Create disposable temporary email inboxes for your AI assistant to receive and read mail.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "affogato-ai",
+   "displayName": "Affogato Ai",
+   "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/affogato-ai",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "design",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "affogato-ai",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "api.affogato.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://api.affogato.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://affogato.ai",
+   "keywords": [
+    "affogato",
+    "ai-images",
+    "ai-video",
+    "text-to-speech",
+    "product-photos",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/affogato-ai/assets/logo.png",
+   "tagline": "Creative studio for AI images, video and audio across 120+ generative models.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "tovel-ai",
+   "displayName": "Tovel Ai",
+   "description": "Connects your assistant to the meeting recordings in your Tovel account. Search recordings and transcripts, read existing summaries, decisions and risks, and review action items, with links back to the original recording. Read-only: it cannot record, upload, send messages, change tasks or delete anything. Access follows your Tovel workspace role and the permissions you approve. Requires a Tovel account with a subscription that includes assistant connections.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/tovel-ai",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "tovel-ai",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "web.tovel.ai",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://web.tovel.ai/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://tovel.ai",
+   "keywords": [
+    "tovel",
+    "meetings",
+    "recordings",
+    "transcripts",
+    "meeting-notes",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/tovel-ai/assets/logo.svg",
+   "tagline": "Search Tovel meeting recordings, transcripts, summaries, decisions and action items.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "clappie",
+   "displayName": "Clappie",
+   "description": "Clappie is a teleprompter app for iPhone and Android. Ask Grok for a script and it lands in the app split into scenes, with the lines to say and the shot notes, ready to read next to the front camera. Before a take you can share one still of a scene with Grok for 10 minutes; Grok compares the shot with the notes and can suggest a change, which you accept or ignore in the app. Clappie generates no images, video or audio, strips location data from the still and deletes it within 5 minutes after the share ends. Sign in with your email; a new email gets an account.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/clappie",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "design",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "clappie",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "getclappie.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://getclappie.com/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://getclappie.com",
+   "keywords": [
+    "clappie",
+    "teleprompter",
+    "scripts",
+    "video",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/clappie/assets/logo.png",
+   "tagline": "Send scripts split into scenes and shot notes to the Clappie teleprompter app.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "filify",
+   "displayName": "Filify",
+   "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/filify",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "marketing",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "filify",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "mcp.filify.app",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://mcp.filify.app/creator"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://filify.app",
+   "keywords": [
+    "filify",
+    "creators",
+    "campaigns",
+    "affiliate",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/filify/assets/logo.png",
+   "tagline": "Query approved creator campaigns, tracking links, discount codes and briefs on Filify.",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "expedia",
+   "displayName": "Expedia",
+   "description": "Search Expedia hotels by destination and dates from Grok Bot through Expedia's MCP server. No Expedia account or sign-in is needed.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/expedia",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": null,
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "expedia",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "www.expedia.com",
+       "localhost": false,
+       "headerKeys": [
+        "User-Agent"
+       ],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://www.expedia.com/playground/mcp"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.expedia.com",
+   "keywords": [
+    "expedia",
+    "hotels",
+    "hotel search",
+    "travel",
+    "trip planning",
+    "lodging",
+    "grok",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/expedia/assets/logo.png",
+   "marketplace": "cursor"
+  },
+  {
+   "name": "opendoor",
+   "displayName": "Opendoor",
+   "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center.",
+   "source": {
+    "type": "git-subdir",
+    "url": "https://github.com/cursor/plugins",
+    "path": "third_party/opendoor",
+    "ref": "main",
+    "sha": "21fd23b108e61ccfbc99f48a07a3168dbec8e052"
+   },
+   "category": "productivity",
+   "strict": null,
+   "license": "MIT",
+   "repository": "https://github.com/cursor/plugins",
+   "mcpServers": [
+    {
+     "name": "opendoor",
+     "path": "mcp.json",
+     "execution": [
+      {
+       "transport": "http",
+       "urlScheme": "https",
+       "urlHost": "ai.opendoor.com",
+       "localhost": false,
+       "headerKeys": [],
+       "oauth": false,
+       "placeholders": [],
+       "type": "mcp",
+       "endpoint": "https://ai.opendoor.com/api/mcp/grok"
+      }
+     ]
+    }
+   ],
+   "homepage": "https://www.opendoor.com",
+   "keywords": [
+    "opendoor",
+    "real-estate",
+    "home-value",
+    "mortgage",
+    "mcp"
+   ],
+   "logoUrl": "https://raw.githubusercontent.com/cursor/plugins/21fd23b108e61ccfbc99f48a07a3168dbec8e052/third_party/opendoor/assets/logo.png",
+   "tagline": "Estimate US home value, compare selling options and plan next-home costs on Opendoor.",
    "marketplace": "cursor"
   }
  ]
