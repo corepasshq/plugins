@@ -13,7 +13,6 @@
         "exa",
         "intercom",
         "dropbox",
-        "discord",
         "desktop-commander",
         "coda",
         "todoist",
@@ -62,9 +61,7 @@
         "atlan",
         "brightdata-plugin",
         "data-engineering",
-        "mixpanel",
         "fiftyone",
-        "nimble",
         "zyte-web-data"
       ]
     },
@@ -97,7 +94,6 @@
         "azure",
         "railway",
         "hostinger",
-        "valtown",
         "deploy-on-aws",
         "google-cloud-storage"
       ]
@@ -129,7 +125,6 @@
       "category": "security",
       "displayLimit": 6,
       "names": [
-        "claude-security",
         "auth0",
         "42crunch-api-security-testing",
         "vanta",
@@ -154,7 +149,6 @@
         "wavus",
         "clay",
         "outreach",
-        "close",
         "leadfeeder",
         "lusha",
         "monday-crm",
