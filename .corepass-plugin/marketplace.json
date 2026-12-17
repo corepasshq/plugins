@@ -29,7 +29,7 @@
       "name": "kanban",
       "source": "./plugins/kanban",
       "displayName": "Corepass HQ",
-      "description": "The Corepass HQ board — read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
+      "description": "Use Board, Docs, Whiteboards and Ideas in Corepass HQ. Available tools depend on your permissions.",
       "category": "productivity",
       "logoUrl": "https://raw.githubusercontent.com/youlandinc/plugins/main/plugins/kanban/logo.svg"
     },

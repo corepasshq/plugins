@@ -1,17 +1,20 @@
 {
   "name": "kanban",
   "displayName": "Corepass HQ",
-  "description": "The Corepass HQ board — read and write cards, move them between columns, assign them to teammates, and file work under an epic, on the team board or your own private one.",
+  "description": "Use Board, Docs, Whiteboards and Ideas in Corepass HQ. Available tools depend on your permissions.",
   "version": "0.1.0",
   "author": {
     "name": "Corepass",
-    "url": "https://work.corepass.com"
+    "url": "https://hq.corepass.com"
   },
-  "homepage": "https://work.corepass.com",
+  "homepage": "https://hq.corepass.com",
   "repository": "https://github.com/youlandinc/plugins",
   "logo": "./logo.svg",
   "keywords": [
-    "kanban",
+    "hq",
+    "docs",
+    "whiteboards",
+    "ideas",
     "board",
     "cards",
     "tasks",
