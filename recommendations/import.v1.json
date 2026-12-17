@@ -16,7 +16,8 @@
         "desktop-commander",
         "coda",
         "todoist",
-        "calendly"
+        "calendly",
+        "fireflies"
       ]
     },
     {
@@ -62,7 +63,10 @@
         "brightdata-plugin",
         "data-engineering",
         "fiftyone",
-        "zyte-web-data"
+        "zyte-web-data",
+        "keboola",
+        "everyn",
+        "artificial-analysis"
       ]
     },
     {
@@ -75,7 +79,9 @@
         "runway-api",
         "superdesign",
         "hyperframes",
-        "ui-theme-designer"
+        "ui-theme-designer",
+        "affogato-ai",
+        "getimg"
       ]
     },
     {
@@ -95,7 +101,8 @@
         "railway",
         "hostinger",
         "deploy-on-aws",
-        "google-cloud-storage"
+        "google-cloud-storage",
+        "createos"
       ]
     },
     {
@@ -134,7 +141,8 @@
         "sonarqube",
         "aikido",
         "workos",
-        "jfrog"
+        "jfrog",
+        "nightvision"
       ]
     },
     {

@@ -16,6 +16,38 @@ Connector/plugin presentation deduplication is owned by the application mechanis
 not a catalog exclusion or a separate recommendation blacklist. Existing
 recommendations such as Asana, GitHub, HubSpot and Wavus remain in this import.
 
+## How storefront filtering, dedup, and backfill work
+
+The Customize storefront (`CustomizePage.tsx` / `customizeApps.ts`) slices each
+category's `names` list to `displayLimit` (6) **after** two runtime filters:
+
+1. **Tab filter (`All` / `Connectors` / `Skills`)**:
+   - `All` (`catalogKind: "all"`): keeps all admitted plugins in the category.
+   - `Connectors` (`catalogKind: "mcp"`): keeps only plugins that ship at least
+     one enabled MCP server.
+   - `Skills` (`catalogKind: "skill"`): keeps only plugins that ship skills,
+     commands, agents, or rules.
+2. **Same-name connector deduplication (`excludePlugins`)**:
+   - On `All` and `Connectors` (`tab !== "skills"`), any catalog plugin whose
+     name matches an enabled account connector (`pairedCatalogName(provider)`,
+     e.g. `github`, `hubspot`, `slack`, `gmail`, `zoom`, `kanban`) is excluded
+     server-side before taking the top `displayLimit` recommendations.
+   - On `Skills`, connector deduplication is not applied.
+
+### Rules for updating `import.v1.json`
+
+1. **Never keep an excluded or missing plugin** in `names`.
+2. **Backfill when removing entries**: replace removed slots with verified,
+   published plugins from the **same canonical category** in `catalog_seed.json`,
+   preserving the deliberate order of existing entries (append backfills unless
+   re-ranking intentionally). Prefer plugins that support **both MCP and Skill**
+   and **Cloud + Desktop**; never substitute an excluded plugin or re-add an
+   entry an operator deliberately removed.
+3. **Maintain tab & dedup buffer**: where catalog supply allows, keep enough
+   entries in each category so that even after removing connector-paired names,
+   at least **6 MCP-bearing** plugins (for `Connectors`) and **6 Skill-bearing**
+   plugins (for `Skills`) survive to fill `displayLimit: 6`.
+
 ## Every catalog update
 
 1. Save the old feed and this import before regeneration.
