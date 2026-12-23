@@ -1,11 +1,13 @@
-# Wavus
+# Wavus for Remy dev
+
+Use a development account with this build. Existing production grants stay bound to the production URL.
 
 Wavus integration — search for customers, companies, investors, and key
 decision-makers in one place, with natural-language prospect search, fit scoring,
 and data enrichment, via the remote Wavus MCP server.
 
 - Product: <https://www.wavus.ai/overview>
-- Endpoint: `https://mcp.corepass.com/mcp` (Streamable HTTP)
+- Endpoint: `https://mcp-dev.corepass.com/mcp` (Streamable HTTP)
 
 ## What this plugin is
 
@@ -16,7 +18,7 @@ One MCP server, nothing else — no skills, commands, agents or hooks:
   "mcpServers": {
     "wavus": {
       "type": "http",
-      "url": "https://mcp.corepass.com/mcp"
+      "url": "https://mcp-dev.corepass.com/mcp"
     }
   }
 }
@@ -53,8 +55,10 @@ that sales-intelligence workflow rather than a general analytics workspace.
 
 Browser-based OAuth at connect time, with **no credential to configure** — no API
 key to paste, no client id, no client secret. The server advertises RFC 7591
-dynamic client registration (`https://mcp.corepass.com/register`), so the client
+dynamic client registration (`https://mcp-dev.corepass.com/register`), so the client
 registers its own public PKCE client during the first authorization.
+
+## Production reference
 
 Verified against the live production endpoint (2026-07-31):
 
