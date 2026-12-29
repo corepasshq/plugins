@@ -6787,61 +6787,6 @@
    ]
   },
   {
-   "name": "clangd-lsp",
-   "displayName": "Clangd Lsp",
-   "description": "C/C++ language server (clangd) for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/clangd-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "clangd": {
-     "command": "clangd",
-     "args": [
-      "--background-index"
-     ],
-     "extensionToLanguage": {
-      ".c": "c",
-      ".h": "c",
-      ".cpp": "cpp",
-      ".cc": "cpp",
-      ".cxx": "cpp",
-      ".hpp": "cpp",
-      ".hxx": "cpp",
-      ".C": "cpp",
-      ".H": "cpp"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/clangd-lsp.png",
-   "tagline": "Code intelligence for C and C++",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "clangd"
-    }
-   ]
-  },
-  {
    "name": "claude-md-management",
    "displayName": "Claude Md Management",
    "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
@@ -9531,50 +9476,6 @@
     {
      "reason": "hook-program",
      "detail": "bootstrap.sh, fusion-foundry-bridge.sh, fusion-skill-router.sh"
-    }
-   ]
-  },
-  {
-   "name": "csharp-lsp",
-   "displayName": "Csharp Lsp",
-   "description": "C# language server for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/csharp-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "csharp-ls": {
-     "command": "csharp-ls",
-     "extensionToLanguage": {
-      ".cs": "csharp"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/csharp-lsp.png",
-   "tagline": "Code intelligence for C# files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "csharp-ls"
     }
    ]
   },
@@ -13791,50 +13692,6 @@
    ]
   },
   {
-   "name": "gopls-lsp",
-   "displayName": "Gopls Lsp",
-   "description": "Go language server for code intelligence and refactoring",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/gopls-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "gopls": {
-     "command": "gopls",
-     "extensionToLanguage": {
-      ".go": "go"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/gopls-lsp.png",
-   "tagline": "Code intelligence for Go files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "gopls"
-    }
-   ]
-  },
-  {
    "author": {
     "name": "GovTribe"
    },
@@ -15592,51 +15449,6 @@
    ]
   },
   {
-   "name": "jdtls-lsp",
-   "displayName": "Jdtls Lsp",
-   "description": "Java language server (Eclipse JDT.LS) for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/jdtls-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "jdtls": {
-     "command": "jdtls",
-     "extensionToLanguage": {
-      ".java": "java"
-     },
-     "startupTimeout": 120000
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/jdtls-lsp.png",
-   "tagline": "Code intelligence for Java files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "jdtls"
-    }
-   ]
-  },
-  {
    "author": {
     "name": "JFrog Ltd.",
     "url": "https://jfrog.com"
@@ -15936,55 +15748,6 @@
     {
      "reason": "stdio-mcp",
      "detail": "dataplex: npx"
-    }
-   ]
-  },
-  {
-   "name": "kotlin-lsp",
-   "displayName": "Kotlin Lsp",
-   "description": "Kotlin language server for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/kotlin-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "kotlin-lsp": {
-     "command": "kotlin-lsp",
-     "args": [
-      "--stdio"
-     ],
-     "extensionToLanguage": {
-      ".kt": "kotlin",
-      ".kts": "kotlin"
-     },
-     "startupTimeout": 120000
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/kotlin-lsp.png",
-   "tagline": "Code intelligence for Kotlin files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "kotlin-lsp"
     }
    ]
   },
@@ -16432,42 +16195,6 @@
     "name": "Shopify"
    },
    "category": "development",
-   "description": "LSP integration for Shopify Liquid templates via the Shopify CLI theme language server.",
-   "displayName": "Liquid Lsp",
-   "homepage": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-lsp",
-   "keywords": [
-    "lsp",
-    "liquid",
-    "shopify",
-    "theme"
-   ],
-   "license": "Apache-2.0",
-   "name": "liquid-lsp",
-   "publisher": {
-    "displayName": "Shopify",
-    "name": "shopify"
-   },
-   "repository": "https://github.com/Shopify/liquid-skills.git",
-   "source": {
-    "path": "plugins/liquid-lsp",
-    "ref": "main",
-    "sha": "ae3e4cc3f454923e388bbd841fd931f0c7bf5be4",
-    "type": "git-subdir",
-    "url": "https://github.com/Shopify/liquid-skills.git"
-   },
-   "strict": null,
-   "tagline": "Code intelligence for Liquid templates",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop",
-    "cloud"
-   ]
-  },
-  {
-   "author": {
-    "name": "Shopify"
-   },
-   "category": "development",
    "description": "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes",
    "displayName": "Liquid Skills",
    "homepage": "https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-skills",
@@ -16885,50 +16612,6 @@
    "surfaces": [
     "desktop",
     "cloud"
-   ]
-  },
-  {
-   "name": "lua-lsp",
-   "displayName": "Lua Lsp",
-   "description": "Lua language server for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/lua-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "lua": {
-     "command": "lua-language-server",
-     "extensionToLanguage": {
-      ".lua": "lua"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/lua-lsp.png",
-   "tagline": "Code intelligence for Lua files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "lua"
-    }
    ]
   },
   {
@@ -21462,53 +21145,6 @@
    ]
   },
   {
-   "name": "php-lsp",
-   "displayName": "Php Lsp",
-   "description": "PHP language server (Intelephense) for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/php-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "intelephense": {
-     "command": "intelephense",
-     "args": [
-      "--stdio"
-     ],
-     "extensionToLanguage": {
-      ".php": "php"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/php-lsp.png",
-   "tagline": "Code intelligence for PHP files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "intelephense"
-    }
-   ]
-  },
-  {
    "category": "database",
    "commands": [
     {
@@ -23580,54 +23216,6 @@
    ]
   },
   {
-   "name": "pyright-lsp",
-   "displayName": "Pyright Lsp",
-   "description": "Python language server (Pyright) for type checking and code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/pyright-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "pyright": {
-     "command": "pyright-langserver",
-     "args": [
-      "--stdio"
-     ],
-     "extensionToLanguage": {
-      ".py": "python",
-      ".pyi": "python"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/pyright-lsp.png",
-   "tagline": "Code intelligence for Python files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "pyright"
-    }
-   ]
-  },
-  {
    "author": {
     "name": "Qdrant"
    },
@@ -24413,54 +24001,6 @@
    ]
   },
   {
-   "name": "ruby-lsp",
-   "displayName": "Ruby Lsp",
-   "description": "Ruby language server for code intelligence and analysis",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/ruby-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "ruby-lsp": {
-     "command": "ruby-lsp",
-     "extensionToLanguage": {
-      ".rb": "ruby",
-      ".rake": "ruby",
-      ".gemspec": "ruby",
-      ".ru": "ruby",
-      ".erb": "erb"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/ruby-lsp.png",
-   "tagline": "Code intelligence for Ruby files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "ruby-lsp"
-    }
-   ]
-  },
-  {
    "author": {
     "name": "Runway"
    },
@@ -24561,50 +24101,6 @@
    "surfaces": [
     "desktop",
     "cloud"
-   ]
-  },
-  {
-   "name": "rust-analyzer-lsp",
-   "displayName": "Rust Analyzer Lsp",
-   "description": "Rust language server for code intelligence and analysis",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/rust-analyzer-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "rust-analyzer": {
-     "command": "rust-analyzer",
-     "extensionToLanguage": {
-      ".rs": "rust"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/rust-analyzer-lsp.png",
-   "tagline": "Code intelligence for Rust files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "rust-analyzer"
-    }
    ]
   },
   {
@@ -29016,50 +28512,6 @@
    ]
   },
   {
-   "name": "swift-lsp",
-   "displayName": "Swift Lsp",
-   "description": "Swift language server (SourceKit-LSP) for code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/swift-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "sourcekit-lsp": {
-     "command": "sourcekit-lsp",
-     "extensionToLanguage": {
-      ".swift": "swift"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/swift-lsp.png",
-   "tagline": "Code intelligence for Swift files",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "sourcekit-lsp"
-    }
-   ]
-  },
-  {
    "author": {
     "name": "Tavily Team"
    },
@@ -29985,60 +29437,6 @@
    "surfaces": [
     "desktop",
     "cloud"
-   ]
-  },
-  {
-   "name": "typescript-lsp",
-   "displayName": "Typescript Lsp",
-   "description": "TypeScript/JavaScript language server for enhanced code intelligence",
-   "source": {
-    "type": "git-subdir",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "path": "plugins/typescript-lsp",
-    "ref": "main",
-    "sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3"
-   },
-   "category": "development",
-   "strict": false,
-   "license": "Apache-2.0",
-   "repository": "https://github.com/anthropics/claude-plugins-official",
-   "author": {
-    "name": "Anthropic",
-    "email": "support@anthropic.com"
-   },
-   "publisher": {
-    "name": "Anthropic",
-    "displayName": "Anthropic"
-   },
-   "lspServers": {
-    "typescript": {
-     "command": "typescript-language-server",
-     "args": [
-      "--stdio"
-     ],
-     "extensionToLanguage": {
-      ".ts": "typescript",
-      ".tsx": "typescriptreact",
-      ".js": "javascript",
-      ".jsx": "javascriptreact",
-      ".mts": "typescript",
-      ".cts": "typescript",
-      ".mjs": "javascript",
-      ".cjs": "javascript"
-     }
-    }
-   },
-   "logoUrl": "https://raw.githubusercontent.com/corepasshq/plugins/main/logos/typescript-lsp.png",
-   "tagline": "Code intelligence for TypeScript and JS",
-   "marketplace": "claude-code",
-   "surfaces": [
-    "desktop"
-   ],
-   "cloudUnsupported": [
-    {
-     "reason": "lsp",
-     "detail": "typescript"
-    }
    ]
   },
   {
@@ -48728,6 +48126,11 @@
    "reason": "It ships skills and sub-agents only, and its README says they do not work until the Chronograph connector is added from Claude's connectors directory; Chronograph publishes no MCP server address, and offers the connector to its clients with a paid Claude subscription.",
    "marketplace": "claude-code"
   },
+  "clangd-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "claude-code-setup": {
    "kind": "claude-code-only",
    "reason": "Recommends and writes Claude Code automations, and shells out to the claude CLI.",
@@ -48767,6 +48170,11 @@
    "kind": "cursor-only",
    "reason": "Manifest sets minClientVersions.cursor to never (Grok Bot/Sand only) and offers CIMD without DCR.",
    "marketplace": "cursor"
+  },
+  "csharp-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
   },
   "cursor-sdk": {
    "kind": "cursor-only",
@@ -48963,6 +48371,11 @@
    "reason": "Its MCP server is api.cursor.com/rest-mcp, which requires a Cursor credential (x-cursor-auth); its one skill only drives that server.",
    "marketplace": "cursor"
   },
+  "gopls-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "gopuff": {
    "kind": "cursor-only",
    "reason": "A Grok Bot plugin: its manifest keeps it out of Cursor, its MCP config names Grok Bot's client, and its server publishes no registration route for another client.",
@@ -48998,10 +48411,20 @@
    "reason": "It ships skills only; its tools come from the QuickBooks connector on a Claude account, and its SETUP.md says a server added by hand fails to sign in because Intuit's authorization server offers no dynamic client registration.",
    "marketplace": "claude-code"
   },
+  "jdtls-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "jepto": {
    "kind": "auth-unsupported",
    "reason": "Authorization server metadata issuer does not match the advertised issuer.",
    "marketplace": "cursor"
+  },
+  "kotlin-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
   },
   "langfuse-observability": {
    "kind": "claude-code-only",
@@ -49022,6 +48445,16 @@
    "kind": "cursor-only",
    "reason": "Its MCP endpoint (services.leadconnectorhq.com/mcp/cursor/v2) is HighLevel's endpoint for Cursor: dynamic client registration refuses Remy (\"This MCP client must use /mcp/muse/v2\").",
    "marketplace": "cursor"
+  },
+  "liquid-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code LSP integration (.lsp.json) and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
+  "lua-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
   },
   "luxury-escapes": {
    "kind": "auth-unsupported",
@@ -49098,6 +48531,11 @@
    "reason": "Its MCP server is api.cursor.com/rest-mcp, which requires a Cursor credential (x-cursor-auth).",
    "marketplace": "cursor"
   },
+  "php-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "phrase": {
    "kind": "auth-unsupported",
    "reason": "Dynamic client registration refuses both loopback and Cloud clients (scope NotNull).",
@@ -49137,6 +48575,11 @@
    "kind": "auth-unsupported",
    "reason": "Returns HTTP 401 with no OAuth metadata and declares no user API-key setting.",
    "marketplace": "cursor"
+  },
+  "pyright-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
   },
   "qt-development-skills": {
    "kind": "endpoint-unusable",
@@ -49203,10 +48646,20 @@
    "reason": "Its MCP URL is a local Rill Developer server (localhost:9009).",
    "marketplace": "claude-code"
   },
+  "ruby-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "runta": {
    "kind": "auth-unsupported",
    "reason": "It offers no DCR, and authorization with Remy's production Client ID Metadata Document returns invalid_client: client is not allowed. Needs Runta to admit Remy's identity.",
    "marketplace": "cursor"
+  },
+  "rust-analyzer-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
   },
   "salesforce-headless-360": {
    "kind": "auth-unsupported",
@@ -49276,6 +48729,11 @@
    "kind": "auth-unsupported",
    "reason": "Its MCP server needs a vendor-registered OAuth app: its authorization server offers no dynamic client registration and the plugin ships no client id."
   },
+  "swift-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
+   "marketplace": "claude-code"
+  },
   "synthflow": {
    "kind": "auth-unsupported",
    "reason": "Its main MCP server (mcp.synthflow.ai) signs in only through a Client ID Metadata Document, which Remy does not publish yet; its authorization server offers no dynamic client registration.",
@@ -49304,6 +48762,11 @@
   "theme-examples": {
    "kind": "claude-code-only",
    "reason": "It contains TypeScript hook modules that import Claude Code's UI API and paint Claude Desktop backdrops; Remy does not load that module or theme API.",
+   "marketplace": "claude-code"
+  },
+  "typescript-lsp": {
+   "kind": "claude-code-only",
+   "reason": "Ships only a Claude Code lspServers declaration and no MCP server, skill, command, agent, or hook; Remy retired native LSP support (ADR-SDK-064) in favor of standard MCP plugins (such as LSP-to-MCP adapters).",
    "marketplace": "claude-code"
   },
   "uber-courier": {
@@ -49360,11 +48823,6 @@
    "kind": "auth-unsupported",
    "reason": "Its MCP server needs a vendor-registered OAuth app: its authorization server offers no dynamic client registration and the plugin ships no client id.",
    "marketplace": "cursor"
-  },
-  "xcode": {
-   "kind": "source-unsupported",
-   "reason": "Upstream installs it from a 'command' source, which Remy cannot install.",
-   "marketplace": "claude-code"
   },
   "zarla": {
    "kind": "auth-unsupported",
